@@ -4,7 +4,7 @@
 
 [Throttle](./throttle)
 
-[Pedals](./pedals)
+[Pedals](./pedals/pedal.md)
 
 # Panels
 
